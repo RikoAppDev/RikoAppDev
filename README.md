@@ -6,7 +6,7 @@
 
 ###
 
--   👨‍🎓 Studying at FIIT STU
+-   👨‍🎓 Studing at FIIT STU
 -   👀 I’m interested in Android app and Web development
 -   📈 I’m enjoing Kotlin with Compose Multiplatform
 
